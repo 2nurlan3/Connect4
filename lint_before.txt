@@ -1,20 +1,87 @@
-connect4_original.py:1:5: E225 missing whitespace around operator
-connect4_original.py:2:5: E225 missing whitespace around operator
-connect4_original.py:5:2: E111 indentation is not a multiple of 4
-connect4_original.py:6:2: E111 indentation is not a multiple of 4
-connect4_original.py:9:2: E111 indentation is not a multiple of 4
+connect4_original.py:10:2: E111 indentation is not a multiple of 4
 connect4_original.py:13:2: E111 indentation is not a multiple of 4
-connect4_original.py:16:2: E111 indentation is not a multiple of 4
-connect4_original.py:17:3: E111 indentation is not a multiple of 4
-connect4_original.py:22:80: E501 line too long (99 > 79 characters)
-connect4_original.py:22:85: E701 multiple statements on one line (colon)
-connect4_original.py:25:80: E501 line too long (99 > 79 characters)
-connect4_original.py:25:85: E701 multiple statements on one line (colon)
-connect4_original.py:28:80: E501 line too long (103 > 79 characters)
-connect4_original.py:28:89: E701 multiple statements on one line (colon)
-connect4_original.py:31:80: E501 line too long (103 > 79 characters)
-connect4_original.py:31:89: E701 multiple statements on one line (colon)
-connect4_original.py:40:2: E111 indentation is not a multiple of 4
-connect4_original.py:42:4: E225 missing whitespace around operator
-connect4_original.py:43:4: E225 missing whitespace around operator
-connect4_original.py:68:14: E225 missing whitespace around operator
+connect4_original.py:14:3: E111 indentation is not a multiple of 4
+connect4_original.py:15:4: E111 indentation is not a multiple of 4
+connect4_original.py:16:4: E111 indentation is not a multiple of 4
+connect4_original.py:17:2: E111 indentation is not a multiple of 4
+connect4_original.py:20:2: E111 indentation is not a multiple of 4
+connect4_original.py:21:3: E111 indentation is not a multiple of 4
+connect4_original.py:22:4: E111 indentation is not a multiple of 4
+connect4_original.py:22:68: E701 multiple statements on one line (colon)
+connect4_original.py:23:2: E111 indentation is not a multiple of 4
+connect4_original.py:24:3: E111 indentation is not a multiple of 4
+connect4_original.py:25:4: E111 indentation is not a multiple of 4
+connect4_original.py:25:68: E701 multiple statements on one line (colon)
+connect4_original.py:26:2: E111 indentation is not a multiple of 4
+connect4_original.py:27:3: E111 indentation is not a multiple of 4
+connect4_original.py:28:80: E501 line too long (85 > 79 characters)
+connect4_original.py:28:4: E111 indentation is not a multiple of 4
+connect4_original.py:28:74: E701 multiple statements on one line (colon)
+connect4_original.py:29:2: E111 indentation is not a multiple of 4
+connect4_original.py:30:3: E111 indentation is not a multiple of 4
+connect4_original.py:31:80: E501 line too long (85 > 79 characters)
+connect4_original.py:31:4: E111 indentation is not a multiple of 4
+connect4_original.py:31:74: E701 multiple statements on one line (colon)
+connect4_original.py:32:2: E111 indentation is not a multiple of 4
+connect4_original.py:35:2: E111 indentation is not a multiple of 4
+connect4_original.py:45:80: E501 line too long (93 > 79 characters)
+connect4_original.py:46:80: E501 line too long (124 > 79 characters)
+connect4_original.py:47:80: E501 line too long (154 > 79 characters)
+connect4_original.py:49:80: E501 line too long (91 > 79 characters)
+connect4_original.py:58:80: E501 line too long (252 > 79 characters)
+connect4_original.py:64:2: E111 indentation is not a multiple of 4
+connect4_original.py:65:2: E111 indentation is not a multiple of 4
+connect4_original.py:66:2: E111 indentation is not a multiple of 4
+connect4_original.py:67:3: E111 indentation is not a multiple of 4
+connect4_original.py:68:3: E111 indentation is not a multiple of 4
+connect4_original.py:69:3: E111 indentation is not a multiple of 4
+connect4_original.py:70:3: E111 indentation is not a multiple of 4
+connect4_original.py:71:3: E111 indentation is not a multiple of 4
+connect4_original.py:72:2: E111 indentation is not a multiple of 4
+connect4_original.py:75:2: E111 indentation is not a multiple of 4
+connect4_original.py:76:2: E111 indentation is not a multiple of 4
+connect4_original.py:79:2: E111 indentation is not a multiple of 4
+connect4_original.py:80:2: E111 indentation is not a multiple of 4
+connect4_original.py:88:2: E111 indentation is not a multiple of 4
+connect4_original.py:89:3: E111 indentation is not a multiple of 4
+connect4_original.py:90:4: E111 indentation is not a multiple of 4
+connect4_original.py:91:4: E111 indentation is not a multiple of 4
+connect4_original.py:92:4: E111 indentation is not a multiple of 4
+connect4_original.py:93:4: E111 indentation is not a multiple of 4
+connect4_original.py:94:4: E111 indentation is not a multiple of 4
+connect4_original.py:95:4: E111 indentation is not a multiple of 4
+connect4_original.py:96:3: E111 indentation is not a multiple of 4
+connect4_original.py:97:4: E111 indentation is not a multiple of 4
+connect4_original.py:98:3: E111 indentation is not a multiple of 4
+connect4_original.py:99:4: E111 indentation is not a multiple of 4
+connect4_original.py:100:4: E111 indentation is not a multiple of 4
+connect4_original.py:101:4: E111 indentation is not a multiple of 4
+connect4_original.py:102:4: E111 indentation is not a multiple of 4
+connect4_original.py:103:4: E111 indentation is not a multiple of 4
+connect4_original.py:104:3: E111 indentation is not a multiple of 4
+connect4_original.py:105:4: E111 indentation is not a multiple of 4
+connect4_original.py:107:80: E501 line too long (90 > 79 characters)
+connect4_original.py:108:4: E111 indentation is not a multiple of 4
+connect4_original.py:110:4: E111 indentation is not a multiple of 4
+connect4_original.py:126:4: E111 indentation is not a multiple of 4
+connect4_original.py:127:3: E111 indentation is not a multiple of 4
+connect4_original.py:128:4: E111 indentation is not a multiple of 4
+connect4_original.py:129:4: E111 indentation is not a multiple of 4
+connect4_original.py:131:2: E111 indentation is not a multiple of 4
+connect4_original.py:132:3: E111 indentation is not a multiple of 4
+connect4_original.py:133:3: E111 indentation is not a multiple of 4
+connect4_original.py:134:3: E111 indentation is not a multiple of 4
+connect4_original.py:135:3: E111 indentation is not a multiple of 4
+connect4_original.py:136:3: E111 indentation is not a multiple of 4
+connect4_original.py:137:3: E111 indentation is not a multiple of 4
+connect4_original.py:139:2: E111 indentation is not a multiple of 4
+connect4_original.py:140:3: E111 indentation is not a multiple of 4
+connect4_original.py:143:2: E111 indentation is not a multiple of 4
+connect4_original.py:144:3: E111 indentation is not a multiple of 4
+connect4_original.py:145:3: E111 indentation is not a multiple of 4
+connect4_original.py:146:3: E111 indentation is not a multiple of 4
+connect4_original.py:147:4: E111 indentation is not a multiple of 4
+connect4_original.py:148:3: E111 indentation is not a multiple of 4
+connect4_original.py:149:4: E111 indentation is not a multiple of 4
+connect4_original.py:150:3: E111 indentation is not a multiple of 4
+connect4_original.py:153:2: E111 indentation is not a multiple of 4
