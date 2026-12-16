@@ -1,0 +1,20 @@
+connect4_original.py:1:5: E225 missing whitespace around operator
+connect4_original.py:2:5: E225 missing whitespace around operator
+connect4_original.py:5:2: E111 indentation is not a multiple of 4
+connect4_original.py:6:2: E111 indentation is not a multiple of 4
+connect4_original.py:9:2: E111 indentation is not a multiple of 4
+connect4_original.py:13:2: E111 indentation is not a multiple of 4
+connect4_original.py:16:2: E111 indentation is not a multiple of 4
+connect4_original.py:17:3: E111 indentation is not a multiple of 4
+connect4_original.py:22:80: E501 line too long (99 > 79 characters)
+connect4_original.py:22:85: E701 multiple statements on one line (colon)
+connect4_original.py:25:80: E501 line too long (99 > 79 characters)
+connect4_original.py:25:85: E701 multiple statements on one line (colon)
+connect4_original.py:28:80: E501 line too long (103 > 79 characters)
+connect4_original.py:28:89: E701 multiple statements on one line (colon)
+connect4_original.py:31:80: E501 line too long (103 > 79 characters)
+connect4_original.py:31:89: E701 multiple statements on one line (colon)
+connect4_original.py:40:2: E111 indentation is not a multiple of 4
+connect4_original.py:42:4: E225 missing whitespace around operator
+connect4_original.py:43:4: E225 missing whitespace around operator
+connect4_original.py:68:14: E225 missing whitespace around operator
